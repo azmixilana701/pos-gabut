@@ -58,7 +58,8 @@
   .section-head{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 10px}
   .section-head h2{margin:0;font-size:12px;letter-spacing:.09em;font-weight:800;color:var(--muted)}
   .pill{font-size:11px;font-weight:800;letter-spacing:.05em;padding:5px 8px;border-radius:999px;background:var(--green-dim);color:var(--green-text);border:1px solid #1e4d31}
-  .pos{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:16px}
+  .pill.muted{background:#1e222d;color:#cbd5e1;border-color:var(--line2)}
+  .pos{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:12px}
   .pos-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
   .pos-id{font-size:11px;font-weight:800;letter-spacing:.07em;color:var(--green-text)}
   .pos-name{margin-top:4px;font-size:18px;font-weight:800;letter-spacing:-0.01em}
@@ -101,7 +102,7 @@
     <div class="logo" aria-hidden="true">K</div>
     <div class="htext">
       <h1>Pos Gabut</h1>
-      <p>KantorLP Bot · Meteora DLMM · modal $175 (≈2 SOL)</p>
+      <p>KantorLP Bot · Meteora DLMM · 2 jalur paper, modal $175 per jalur</p>
       <div class="badges">
         <span class="badge paper"><span class="dot"></span> PAPER</span>
         <span class="badge locked"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> LIVE TERKUNCI</span>
@@ -115,26 +116,59 @@
     <button class="tab" type="button">Wallet</button>
   </nav>
 
-  <section class="stats" aria-label="Ringkasan">
+  <div class="section-head">
+    <h2>JALUR V1 · SEJAK 27 NOV</h2>
+    <span class="pill muted">6 TUTUP · 0 MENANG</span>
+  </div>
+
+  <section class="stats" aria-label="Ringkasan jalur v1">
     <article class="stat">
       <label>Equity (paper)</label>
-      <div class="val">$110.89</div>
-      <div class="sub">1 posisi terbuka · KLP-005</div>
+      <div class="val">$91.00</div>
+      <div class="sub">modal $175 · model biaya array penuh</div>
     </article>
     <article class="stat">
-      <label>Realized Net</label>
-      <div class="val">-$64.11</div>
-      <div class="sub">bersih setelah biaya array</div>
+      <label>Realized Net (model)</label>
+      <div class="val">-$84.00</div>
+      <div class="sub">6 posisi tutup · semua max_hold</div>
+    </article>
+    <article class="stat">
+      <label>Net riil (array terverifikasi)</label>
+      <div class="val">-$29.57</div>
+      <div class="sub">5 posisi pertama, array $0 · KLP-006 belum terverifikasi</div>
     </article>
     <article class="stat">
       <label>Win Rate</label>
       <div class="val">0%</div>
+      <div class="sub">0W / 6L</div>
+    </article>
+  </section>
+
+  <div class="section-head">
+    <h2>JALUR V2 · SEJAK 30 NOV</h2>
+    <span class="pill">4 TUTUP · 1 MENANG</span>
+  </div>
+
+  <section class="stats" aria-label="Ringkasan jalur v2">
+    <article class="stat">
+      <label>Equity (paper)</label>
+      <div class="val green">$174.21</div>
+      <div class="sub">modal $175</div>
+    </article>
+    <article class="stat">
+      <label>Realized Net</label>
+      <div class="val">-$0.79</div>
+      <div class="sub">biaya array terverifikasi on-chain ($0)</div>
+    </article>
+    <article class="stat">
+      <label>Win Rate</label>
+      <div class="val">25%</div>
       <div class="sub">4 posisi tutup</div>
     </article>
     <article class="stat">
       <label>W / L</label>
-      <div class="val">0W / 4L</div>
-      <div class="sub">4 CLOSED</div>
+      <div class="val">1W / 3L</div>
+      <div class="sub">menang pertama: KLP2-004 +$1.30</div>
     </article>
   </section>
 
@@ -146,7 +180,7 @@
     <article class="mod">
       <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
       <div class="mod-top"><h3>POOL SCANNER</h3><span class="tag">SCAN</span></div>
-      <p>fee/TVL ≥1% · bin 100–400</p>
+      <p>fee/TVL ≥1% · bin 100–400 · v2: momentum ≥ −12%, umur ≥3 hari, mcap ≥$300rb</p>
     </article>
     <article class="mod">
       <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/></svg></div>
@@ -156,7 +190,7 @@
     <article class="mod">
       <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
       <div class="mod-top"><h3>POSISI PAPER</h3><span class="tag green">ACTIVE</span></div>
-      <p>KLP-005 MoonBoy-SOL · $140 · 2 array</p>
+      <p>KLP-007 JIMMY-SOL (v1) · KLP2-005 MoonBoy-SOL (v2)</p>
     </article>
     <article class="mod">
       <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></div>
@@ -166,46 +200,75 @@
     <article class="mod">
       <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
       <div class="mod-top"><h3>TP / SL GUARD</h3><span class="tag green">ARMED</span></div>
-      <p>TP +20% · emergency −30% · maks 12 jam</p>
+      <p>TP +20% · maks 12 jam · v1 darurat −30% · v2 darurat −15% + min-yield 120 mnt</p>
     </article>
     <article class="mod">
       <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></div>
       <div class="mod-top"><h3>BIAYA ARRAY</h3><span class="tag">TRACKED</span></div>
-      <p>0,0635 SOL/array · PnL bersih selalu ditampilkan</p>
+      <p>v2 verifikasi on-chain saat buka · pool ramai = $0 · v1 masih model 0,0635 SOL/array</p>
     </article>
   </section>
 
   <div class="section-head">
     <h2>POSISI TERBUKA</h2>
-    <span class="pill" style="background:#1e222d;color:#cbd5e1;border-color:var(--line2)">● MENUNGGU CEK</span>
+    <span class="pill">2 POSISI</span>
   </div>
 
   <article class="pos">
     <div class="pos-top">
       <div>
-        <div class="pos-id">KLP-005</div>
+        <div class="pos-id">KLP-007 · JALUR V1</div>
+        <div class="pos-name">JIMMY-SOL</div>
+      </div>
+      <div class="pos-size"><b>$140</b><span>ukuran posisi</span></div>
+    </div>
+
+    <div class="pnl">
+      <div><label>PnL bersih sementara</label><strong>-$9.14 (-6.53%)</strong></div>
+      <div class="note">termasuk model biaya<br>array $9.16 · cek 14:34 WIB</div>
+    </div>
+
+    <div class="grid">
+      <div class="kv"><label>Harga entry</label><div>0.0000078612</div></div>
+      <div class="kv"><label>Harga sekarang</label><div>0.0000082622<br><small>+5,1% dari entry</small></div></div>
+      <div class="kv"><label>Fee terkumpul</label><div>$0.08</div></div>
+      <div class="kv"><label>Status range</label><div class="down">di luar range</div></div>
+      <div class="kv"><label>Estimasi biaya bin array</label><div>$9.16 <small>· 2 array · bin step 100 · model</small></div></div>
+      <div class="kv"><label>Rent</label><div>$4.25</div></div>
+      <div class="kv"><label>Dibuka</label><div>1 Des 07:26 WIB</div></div>
+      <div class="kv"><label>Batas max hold</label><div>±19:26 WIB</div></div>
+    </div>
+  </article>
+
+  <article class="pos">
+    <div class="pos-top">
+      <div>
+        <div class="pos-id">KLP2-005 · JALUR V2</div>
         <div class="pos-name">MoonBoy-SOL</div>
       </div>
       <div class="pos-size"><b>$140</b><span>ukuran posisi</span></div>
     </div>
 
     <div class="pnl">
-      <div><label>PnL bersih sementara</label><strong style="color:var(--muted)">—</strong></div>
-      <div class="note">belum ada<br>cek pertama</div>
+      <div><label>PnL bersih sementara</label><strong>-$0.06 (-0.04%)</strong></div>
+      <div class="note">biaya array $0<br>terverifikasi · cek 14:34 WIB</div>
     </div>
 
     <div class="grid">
-      <div class="kv"><label>Harga entry</label><div>0.0000100815</div></div>
-      <div class="kv"><label>Harga sekarang</label><div>—<br><small>belum dicek</small></div></div>
+      <div class="kv"><label>Harga entry</label><div>0.0000099817</div></div>
+      <div class="kv"><label>Harga sekarang</label><div>0.0000114737<br><small>+14,9% dari entry</small></div></div>
       <div class="kv"><label>Fee terkumpul</label><div>$0.00</div></div>
-      <div class="kv"><label>Status range</label><div>menunggu cek</div></div>
-      <div class="kv"><label>Estimasi biaya bin array</label><div>$9.05 <small>· 2 array · bin step 100</small></div></div>
-      <div class="kv"><label>Rent</label><div>$4.20</div></div>
+      <div class="kv"><label>Status range</label><div class="down">di luar range</div></div>
+      <div class="kv"><label>Biaya bin array</label><div>$0 <small>· 2 array · bin step 100 · terverifikasi on-chain</small></div></div>
+      <div class="kv"><label>Rent</label><div>$4.30</div></div>
+      <div class="kv"><label>Dibuka</label><div>1 Des 13:45 WIB</div></div>
+      <div class="kv"><label>Batas max hold</label><div>±2 Des 01:45 WIB</div></div>
     </div>
   </article>
 
   <footer>
-    Snapshot data: 30 Nov 2026, 07:07 WIB · Mode paper, bukan dana asli
+    Snapshot data: 1 Des 2026, 14:41 WIB · Mode paper, bukan dana asli<br>
+    Net v1 memakai model biaya array worst-case; verifikasi on-chain 30 Nov menunjukkan array $0 untuk pool JIMMY, FIONA, SIDOOR, dan MoonBoy.
   </footer>
 </div>
 <script>
